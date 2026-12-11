@@ -1,0 +1,97 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int marks[5] = {99, 99, 99, 99, 99};
+    int i = 0;
+    int num = 0;
+    int sum = 0;
+    float average = 0;
+    for (i = 0; i <= 4; i++){
+    	num = marks[i]; 
+    	sum = num + sum;
+	}
+	cout << "total : " << sum << endl;
+	average = sum / 5;
+	cout << "average : " << average;
+}
+====================================================================================================================
+#include <iostream>
+using namespace std;
+
+int main() {
+    int marks[5] = {99, 0, 0, 0, 95};
+
+    int largest = marks[0];
+    int smallest = marks[0];
+
+    for (int i = 0; i < 4; i++) {
+        if (marks[i] > largest) {
+            largest = marks[i];
+        }
+        if (marks[i] < smallest) {
+            smallest = marks[i];
+        }
+    }
+
+    cout << "Largest: " << largest << endl;
+    cout << "Smallest: " << smallest << endl;
+
+    return 0;
+}
+====================================================================================================================
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num = 99;
+    int marks[5] = {99, 0, 0, 0, 95};
+    bool found = false;
+
+    for (int i = 0; i < 4; i++) {
+        if (marks[i] == num) {
+            cout << "Element found at index " << i << " : " << marks[i] << " = " << num << endl;
+            found = true;
+            break;
+        }
+    }
+
+    if (!found) {
+        cout << "Element Not Found" << endl;
+    }
+
+    return 0;
+}
+====================================================================================================================
+#include <iostream>
+using namespace std;
+
+int main() {
+    int marks[5] = {1973, 2954, 9374, 7830, 5915};
+    int even = 0, odd = 0, num = 0;
+
+    for (int i = 0; i <= 4; i++){
+        num = marks[i] % 2;
+        if(num == 0){
+            cout << "Number At Index " << i << " is even : " << marks[i] << endl;
+        } else {
+            cout << "Number At Index " << i << " is odd : " << marks[i] << endl;
+        }
+    }
+
+    return 0;
+}
+===================================================================================================================
+#include <iostream>
+using namespace std;
+
+int main() {
+    int i = 0;
+    int marks[5] = {1, 2, 3, 4, 5};
+
+    for (i = 4; i >= 0; i--){
+            cout << marks[i] << endl;
+    }
+
+    return 0;
+}
