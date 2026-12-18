@@ -1,0 +1,88 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a[2][2];
+    int i, j;
+
+    for (i = 0; i < 2; i++){
+        for (j = 0; j < 2; j++){
+            cout << "Enter Number For Index At Row " << i << " and Column " << j << " : ";
+            cin >> a[i][j];
+        }
+    }
+
+    cout << "2D Array" << endl;
+        for (i = 0; i < 2; i++){
+           for (j = 0; j < 2; j++){
+            cout << a[i] [j];
+        }
+            cout << endl;
+    }
+}
+
+=============================================================================================================================
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a[3][3];
+    int i, j;
+    int sum = 0;
+
+    for (i = 0; i < 3; i++){
+        for (j = 0; j < 3; j++){
+            cout << "Enter Number For Index At Row " << i << " and Column " << j << " : ";
+            cin >> a[i][j];
+            sum += a[i][j];
+        }
+    }
+
+    cout << "Sum Of All Elments : " << sum << endl;
+}
+
+=============================================================================================================================
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a[2][3];
+    int i, j;
+    int sum = 0;
+    int average;
+
+    for (i = 0; i < 2; i++){
+        for (j = 0; j < 3; j++){
+            cout << "Enter Number For Index At Row " << i << " and Column " << j << " : ";
+            cin >> a[i][j];
+            sum += a[i][j];
+        }
+    }
+
+    cout << "Average Of All Elments : " << sum / 6 << endl;
+}
+
+=============================================================================================================================
+
+#include <iostream>
+using namespace std;
+
+int add (int num1, int num2){
+    int sum = num1 + num2;
+    return sum;
+}
+
+int main() {
+    int a , b;
+
+        cout << "Enter Number a : ";
+        cin >> a;
+
+        cout << "Enter Number b : ";
+        cin >> b;
+
+        cout << "Sum : " << add(a,b);
+        return 0;
+}
